@@ -1,0 +1,762 @@
+﻿<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"on-error-container":"#93000a","on-primary-fixed-variant":"#2d476f","on-surface-variant":"#43474e","on-secondary-fixed":"#2a1700","on-error":"#ffffff","surface-container":"#e5eeff","surface-container-lowest":"#ffffff","primary-container":"#1a365d","secondary-container":"#fea619","surface-container-highest":"#d3e4fe","error-container":"#ffdad6","surface-bright":"#f8f9ff","outline":"#74777f","on-surface":"#0b1c30","outline-variant":"#c4c6cf","on-background":"#0b1c30","on-primary-fixed":"#001b3c","on-tertiary":"#ffffff","secondary-fixed-dim":"#ffb95f","tertiary-container":"#253558","tertiary-fixed":"#d9e2ff","surface-dim":"#cbdbf5","on-tertiary-container":"#8f9ec7","tertiary":"#0e1f41","primary":"#002045","on-secondary-container":"#684000","surface-tint":"#455f88","surface-container-high":"#dce9ff","inverse-surface":"#213145","secondary":"#855300","tertiary-fixed-dim":"#b6c6f1","on-secondary-fixed-variant":"#653e00","secondary-fixed":"#ffddb8","primary-fixed-dim":"#adc7f7","inverse-on-surface":"#eaf1ff","surface":"#f8f9ff","on-primary-container":"#86a0cd","on-tertiary-fixed":"#081a3c","inverse-primary":"#adc7f7","on-secondary":"#ffffff","error":"#ba1a1a","surface-variant":"#d3e4fe","background":"#f8f9ff","on-primary":"#ffffff","primary-fixed":"#d6e3ff","on-tertiary-fixed-variant":"#37466a","surface-container-low":"#eff4ff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin-mobile":"1rem","gutter-sm":"1rem","space-sm":"0.5rem","space-xl":"2rem","space-lg":"1.5rem","space-2xl":"3rem","gutter":"1.5rem","margin":"2rem","space-xs":"0.25rem","space-md":"1rem","space-2xs":"0.125rem"},"fontFamily":{"label-sm":["Inter"],"stat-counter":["Inter"],"label-lg":["Inter"],"label-md":["Inter"],"headline-md":["Inter"],"headline-sm":["Inter"],"body-md":["Inter"],"body-lg":["Inter"],"headline-lg":["Inter"],"headline-lg-mobile":["Inter"],"display-lg":["Inter"],"display-lg-mobile":["Inter"],"body-sm":["Inter"]},"fontSize":{"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.03em","fontWeight":"500"}],"stat-counter":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"headline-md":["22px",{"lineHeight":"28px","fontWeight":"600"}],"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-lg":["30px",{"lineHeight":"38px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"display-lg":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"display-lg-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-tertiary text-on-tertiary z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col"><div class="px-space-lg py-space-lg flex items-center gap-space-sm bg-tertiary-container"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAERbnjQgJC865dwOWx_Vw6MPdGF4atR8C2fFyl8kIrBSzwhddGAGdXNGhbmg2wyHzj7BQU0WRSRQrE3HUFP8oIvSzKw72VOI6IsM-8bBNM_-FW7pc-ul0tN2mlLgJYJhIq7bVV2xFIumeFQpEnmO1MAwMwmHhqO-RuiWnf8wfrmwdqsu7V5BQcd7iVe4isKxfotrNRtat47SpHgTzqx9Y6QwWu21JG0FvClKbktXpeZZNtBRvG7XZ5KA" alt="Logo Pemda" class="h-8 w-auto object-contain"><div><div class="font-headline-sm text-headline-sm text-surface-container-lowest font-bold tracking-tight">SIGAP KOTA</div><div class="font-label-sm text-label-sm text-on-tertiary-container">Command Center Prov/Pemda</div></div></div><nav class="flex flex-col gap-space-2xs px-space-sm py-space-md">
+  <a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-tertiary-container hover:bg-tertiary-container hover:text-surface-container-lowest transition-all" href="index.html">
+    <div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">inbox</span><span class="font-label-lg text-label-lg">Antrean Verifikasi</span></div>
+    <span class="px-space-xs py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold">14 Baru</span>
+  </a>
+  <a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-tertiary-container hover:bg-tertiary-container hover:text-surface-container-lowest transition-all" href="peta-sebaran.html">
+    <span class="material-symbols-outlined text-[20px]">map</span><span class="font-label-lg text-label-lg">Peta Sebaran Laporan</span>
+  </a>
+  <a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-tertiary-container hover:bg-tertiary-container hover:text-surface-container-lowest transition-all" href="master-data-opd.html">
+    <span class="material-symbols-outlined text-[20px]">hourglass_top</span><span class="font-label-lg text-label-lg">Monitoring OPD &amp; SLA</span>
+  </a>
+  <a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg transition-all bg-primary-container text-surface-container-lowest font-bold" href="master-data.html">
+    <span class="material-symbols-outlined text-[20px]">database</span><span class="font-label-lg text-label-lg">Master Data</span>
+  </a>
+  <a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-tertiary-container hover:bg-tertiary-container hover:text-surface-container-lowest transition-all" href="audit-log.html">
+    <span class="material-symbols-outlined text-[20px]">verified_user</span><span class="font-label-lg text-label-lg">Audit Log Sistem</span>
+  </a>
+  <a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-tertiary-container hover:bg-tertiary-container hover:text-surface-container-lowest transition-all" href="master-data-rbac.html">
+    <span class="material-symbols-outlined text-[20px]">settings</span><span class="font-label-lg text-label-lg">Pengaturan Sistem</span>
+  </a>
+</nav></div><div class="p-space-md m-space-sm rounded-lg bg-tertiary-container text-surface-container-lowest"><div class="flex items-center justify-between mb-space-2xs"><span class="font-label-sm text-label-sm text-on-tertiary-container">SLA Command Center</span><span class="font-label-sm text-label-sm font-bold text-secondary-fixed-dim">89%</span></div><div class="font-label-sm text-label-sm font-semibold mb-space-xs text-surface-container-lowest">Target: &lt; 120 Menit</div><div class="w-full h-1.5 rounded-full bg-tertiary overflow-hidden"><div class="h-full bg-secondary-container rounded-full" style="width: 89%"></div></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 z-40 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 w-full px-space-lg flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm font-bold text-primary tracking-tight">SIGAP KOTA</span><span class="px-space-xs py-0.5 rounded bg-primary-container text-surface-container-lowest font-label-sm text-label-sm font-semibold">PORTAL ADMIN PEMDA</span><a href="../index.html" class="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-surface-container-high hover:bg-primary-container hover:text-on-primary text-primary font-label-sm text-[11px] font-semibold transition-all ml-2" title="Kembali ke Portal Pengaduan Warga"><span class="material-symbols-outlined text-[14px]">public</span><span>Ke Portal Warga</span></a></div><span class="font-label-sm text-label-sm text-on-surface-variant">Kemitraan Universitas Teknokrat Indonesia (UTI)</span></div></div><div class="flex-1 max-w-lg mx-space-md"><div class="relative flex items-center"><span class="material-symbols-outlined absolute left-3 text-outline text-[20px]">search</span><input class="w-full pl-10 pr-space-md py-space-xs rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary-container" placeholder="Cari cepat nomor tiket (#TKT-...) atau NIK warga..." type="text"></div></div><div class="flex items-center gap-space-md"><div class="hidden xl:flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-surface-container-high"><span class="w-2 h-2 rounded-full bg-[#15803D] animate-pulse"></span><span class="font-label-sm text-label-sm text-on-surface font-medium">Sistem Aktif - Realtime RTK GPS</span></div><button class="relative p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[24px]">notifications</span><span class="absolute -top-1 -right-1 px-1.5 py-0.5 rounded-full bg-error text-on-error font-label-sm text-[10px] leading-tight font-bold">5</span></button><div class="flex items-center gap-space-sm pl-space-sm"><div class="flex flex-col text-right"><span class="font-label-lg text-label-lg font-bold text-on-surface leading-tight">Rian Hidayat, S.STP</span><span class="font-label-sm text-label-sm text-on-surface-variant">Super Admin Command Center Kota</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-140px)]"><div class="flex flex-col w-full">
+<!-- Content Body Container -->
+<div class="w-full px-space-lg py-space-md flex flex-col gap-space-lg">
+<!-- Breadcrumb & Top Utility Info -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<nav class="flex items-center gap-space-xs text-on-surface-variant font-label-sm text-label-sm">
+<span class="hover:text-primary transition-colors cursor-pointer">Modul Pemda</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="hover:text-primary transition-colors cursor-pointer">Administrasi Sistem</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="hover:text-primary transition-colors cursor-pointer">Manajemen Master Data Terpadu</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-primary font-semibold">Wilayah Administratif</span>
+</nav>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">update</span>
+<span>Perubahan batas wilayah terakhir: <strong class="text-on-surface font-semibold">Kemarin, 16:30 WIB</strong> oleh Tim Geospasial UTI</span>
+</div>
+</div>
+<!-- Header Section -->
+<div class="flex flex-col lg:flex-row lg:items-start justify-between gap-space-md bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<div class="flex flex-col gap-space-xs max-w-4xl">
+<div class="flex flex-wrap items-center gap-space-xs">
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">Master Data Sistem SIGAP KOTA</h1>
+<span class="px-space-xs py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm font-semibold">v3.4-PROV</span>
+<span class="px-space-xs py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">handshake</span> Kemitraan UTI-Pemda
+          </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Tata kelola batas yurisdiksi administratif, pemetaan geospasial poligon 20 Kecamatan dan 126 Kelurahan, validasi kode wilayah Kemendagri, serta integrasi zona posko reaksi cepat satgas lapangan.
+        </p>
+</div>
+<div class="flex items-center gap-space-sm flex-shrink-0 self-start">
+<button class="px-space-md py-space-xs h-10 rounded-lg bg-surface-container-lowest text-primary hover:bg-surface-container-low transition-colors font-label-lg text-label-lg flex items-center gap-space-xs shadow-sm">
+<span class="material-symbols-outlined text-[18px] text-[#15803D]">cloud_sync</span>
+<span>Sinkronisasi Kemendagri / BPS</span>
+<span class="w-2 h-2 rounded-full bg-[#15803D]"></span>
+</button>
+<button class="px-space-md py-space-xs h-10 rounded-lg bg-primary-container text-surface-container-lowest hover:bg-primary transition-colors font-label-lg text-label-lg flex items-center gap-space-xs shadow-sm">
+<span class="material-symbols-outlined text-[18px]">add_location_alt</span>
+<span>+ Tambah Wilayah / Poligon Baru</span>
+</button>
+</div>
+</div>
+<!-- 4 Tabs Master Data Terpadu -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-1">
+<button class="px-space-md py-space-sm rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all flex items-center gap-space-xs font-label-md text-label-md flex-shrink-0">
+<span class="material-symbols-outlined text-[18px]">category</span>
+<span>Kategori Laporan &amp; Aturan SLA</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-highest text-on-surface font-label-sm text-label-sm">24 Kategori</span>
+</button>
+<button class="px-space-md py-space-sm rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all flex items-center gap-space-xs font-label-md text-label-md flex-shrink-0">
+<span class="material-symbols-outlined text-[18px]">corporate_fare</span>
+<span>Organisasi Perangkat Daerah (OPD)</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-highest text-on-surface font-label-sm text-label-sm">12 Instansi</span>
+</button>
+<button class="px-space-md py-space-sm rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all flex items-center gap-space-xs font-label-md text-label-md flex-shrink-0">
+<span class="material-symbols-outlined text-[18px]">admin_panel_settings</span>
+<span>Pengguna &amp; Hak Akses (RBAC)</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-highest text-on-surface font-label-sm text-label-sm">156 Akun</span>
+</button>
+<button class="px-space-md py-space-sm rounded-lg bg-primary-container text-surface-container-lowest flex items-center gap-space-xs font-label-md text-label-md shadow-sm flex-shrink-0">
+<span class="material-symbols-outlined text-[18px] text-secondary-container">apartment</span>
+<span class="font-bold">Wilayah Administratif</span>
+<span class="px-1.5 py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold">20 Kec / 126 Kel</span>
+</button>
+</div>
+<!-- Top KPI Metrik Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-space-md">
+<!-- KPI 1 -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold">TOTAL YURISDIKSI WILAYAH</span>
+<div class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">account_balance</span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-stat-counter text-stat-counter text-primary">20</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Kecamatan</span>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            126 Kelurahan / Desa • 1.482 RT/RW
+          </div>
+</div>
+<div class="pt-space-xs flex items-center gap-space-xs text-[#15803D] font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span>100% Kode Kemendagri Valid</span>
+</div>
+</div>
+<!-- KPI 2 -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold">LUAS CAKUPAN GEOSPASIAL</span>
+<div class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">polyline</span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-stat-counter text-stat-counter text-primary">297.2</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">km²</span>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            100% Terpetakan (GeoJSON / SHP)
+          </div>
+</div>
+<div class="pt-space-xs flex items-center gap-space-xs text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">gps_fixed</span>
+<span>Presisi RTK GPS: ±0.5 meter</span>
+</div>
+</div>
+<!-- KPI 3 -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold">ZONA &amp; POSKO SATGAS</span>
+<div class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">hub</span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-stat-counter text-stat-counter text-primary">5</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Zona Operasional</span>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Pusat, Barat, Timur, Utara, Selatan
+          </div>
+</div>
+<div class="pt-space-xs flex items-center gap-space-xs text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">fmd_good</span>
+<span>18 Posko Lapangan Reaksi Cepat</span>
+</div>
+</div>
+<!-- KPI 4 -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold">KEPADATAN ADUAN AKTIF</span>
+<div class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-error">
+<span class="material-symbols-outlined text-[20px]">report</span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-stat-counter text-stat-counter text-error">1.042</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Aduan / Bulan</span>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Puncak Beban: Kec. Kedaton &amp; TKP
+          </div>
+</div>
+<div class="pt-space-xs flex items-center gap-space-xs text-[#9A3412] font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">priority_high</span>
+<span>SLA Disposisi Otomatis: 18 Menit</span>
+</div>
+</div>
+</div>
+<!-- Search & Filter Controls -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col xl:flex-row items-center justify-between gap-space-md">
+<div class="relative w-full xl:w-96 flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-outline text-[20px]">search</span>
+<input class="w-full pl-10 pr-space-md py-space-xs rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest shadow-inner" placeholder="Cari nama kecamatan, kelurahan, atau kode Kemendagri..." type="text">
+</div>
+<div class="flex flex-wrap items-center gap-space-xs w-full xl:w-auto">
+<!-- Zona Dropdown -->
+<div class="relative flex items-center">
+<select class="appearance-none bg-surface-container-low text-on-surface font-label-md text-label-md px-space-md py-space-xs pr-8 rounded-lg focus:outline-none cursor-pointer">
+<option>Semua Zona Operasional</option>
+<option>Zona Pusat (Tanjung Karang)</option>
+<option>Zona Barat (Kedaton - Rajabasa)</option>
+<option>Zona Timur (Sukarame - Sukabumi)</option>
+<option>Zona Utara (Kemiling - Langkapura)</option>
+<option>Zona Selatan (Teluk Betung - Panjang)</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 text-outline pointer-events-none text-[18px]">expand_more</span>
+</div>
+<!-- Tingkat Dropdown -->
+<div class="relative flex items-center">
+<select class="appearance-none bg-surface-container-low text-on-surface font-label-md text-label-md px-space-md py-space-xs pr-8 rounded-lg focus:outline-none cursor-pointer">
+<option>Semua Level Yurisdiksi</option>
+<option>Tingkat Kecamatan (20 Unit)</option>
+<option>Tingkat Kelurahan (126 Unit)</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 text-outline pointer-events-none text-[18px]">expand_more</span>
+</div>
+<!-- Status Integrasi -->
+<div class="relative flex items-center">
+<select class="appearance-none bg-surface-container-low text-on-surface font-label-md text-label-md px-space-md py-space-xs pr-8 rounded-lg focus:outline-none cursor-pointer">
+<option>Status Geometri: Semua</option>
+<option>Poligon Valid (100%)</option>
+<option>Perlu Kalibrasi Batas</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 text-outline pointer-events-none text-[18px]">expand_more</span>
+</div>
+<!-- Export Action -->
+<button class="px-space-md py-space-xs rounded-lg bg-surface-container-low text-primary hover:bg-surface-container transition-colors font-label-md text-label-md flex items-center gap-space-xs ml-auto xl:ml-0">
+<span class="material-symbols-outlined text-[18px]">file_download</span>
+<span>Export Peta (GeoJSON / SHP / XLS)</span>
+</button>
+</div>
+</div>
+<!-- Main Content Split Layout: Data Table + Interactive Map Preview -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md items-start">
+<!-- Left Column: Master Table (7 Cols on Desktop) -->
+<div class="lg:col-span-8 flex flex-col gap-space-md">
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col">
+<div class="p-space-md bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">table_rows</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">Daftar Kecamatan &amp; Delegasi Yurisdiksi</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Menampilkan 6 dari 20 Kecamatan</span>
+</div>
+<div class="w-full overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container-lowest text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-space-sm px-space-md">Kecamatan &amp; Kode</th>
+<th class="py-space-sm px-space-md">Cakupan Wilayah</th>
+<th class="py-space-sm px-space-md">Zona Posko</th>
+<th class="py-space-sm px-space-md">Koordinator PIC</th>
+<th class="py-space-sm px-space-md">Aduan Aktif</th>
+<th class="py-space-sm px-space-md">Status GIS</th>
+<th class="py-space-sm px-space-md text-right">Aksi</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 text-on-surface font-body-sm text-body-sm">
+<!-- Row 1: Kedaton -->
+<tr class="hover:bg-surface-container-low transition-colors bg-surface-container-lowest">
+<td class="py-space-sm px-space-md">
+<div class="flex items-center gap-space-xs">
+<div class="w-2 h-2 rounded-full bg-secondary-container"></div>
+<div>
+<div class="font-label-lg text-label-lg font-bold text-primary">Kec. Kedaton</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Kemendagri: <code class="bg-surface-container px-1 py-0.5 rounded text-primary font-mono font-semibold">18.71.02</code></div>
+</div>
+</div>
+</td>
+<td class="py-space-sm px-space-md">
+<div class="font-label-md text-label-md font-semibold text-on-surface">7 Kelurahan</div>
+<div class="text-on-surface-variant text-[11px]">Luas: 12.8 km² (84 RT)</div>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-semibold inline-block">
+                      Zona Barat
+                    </span>
+<div class="text-[11px] text-on-surface-variant mt-0.5">Posko Gedong Meneng</div>
+</td>
+<td class="py-space-sm px-space-md">
+<div class="font-label-md text-label-md font-medium text-on-surface">Drs. M. Zulkifli, M.Si</div>
+<div class="text-[11px] text-on-surface-variant">0812-7934-8821</div>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-bold inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">warning</span> 68 Laporan
+                    </span>
+<div class="text-[11px] text-[#9A3412] mt-0.5 font-semibold">Kerawanan Tinggi</div>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="px-2 py-0.5 rounded-full bg-[#F0FDF4] text-[#15803D] font-label-sm text-label-sm font-semibold flex items-center gap-1 w-max">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> GeoJSON Valid
+                    </span>
+</td>
+<td class="py-space-sm px-space-md text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1 rounded hover:bg-surface-container text-primary" title="Peta Poligon">
+<span class="material-symbols-outlined text-[18px]">map</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container text-primary" title="Kelurahan">
+<span class="material-symbols-outlined text-[18px]">list_alt</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container text-primary" title="Edit">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2: Rajabasa -->
+<tr class="hover:bg-surface-container-low transition-colors bg-surface-container-lowest">
+<td class="py-space-sm px-space-md">
+<div class="flex items-center gap-space-xs">
+<div class="w-2 h-2 rounded-full bg-primary-container"></div>
+<div>
+<div class="font-label-lg text-label-lg font-bold text-primary">Kec. Rajabasa</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Kemendagri: <code class="bg-surface-container px-1 py-0.5 rounded text-primary font-mono font-semibold">18.71.13</code></div>
+</div>
+</div>
+</td>
+<td class="py-space-sm px-space-md">
+<div class="font-label-md text-label-md font-semibold text-on-surface">7 Kelurahan</div>
+<div class="text-on-surface-variant text-[11px]">Luas: 16.2 km² (72 RT)</div>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-semibold inline-block">
+                      Zona Barat
+                    </span>
+<div class="text-[11px] text-on-surface-variant mt-0.5">Posko Terminal Induk</div>
+</td>
+<td class="py-space-sm px-space-md">
+<div class="font-label-md text-label-md font-medium text-on-surface">Hendri Gunawan, S.Sos</div>
+<div class="text-[11px] text-on-surface-variant">0813-8820-9114</div>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm font-bold inline-flex items-center gap-1">
+                      34 Laporan
+                    </span>
+<div class="text-[11px] text-on-surface-variant mt-0.5">Kerawanan Sedang</div>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="px-2 py-0.5 rounded-full bg-[#F0FDF4] text-[#15803D] font-label-sm text-label-sm font-semibold flex items-center gap-1 w-max">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> GeoJSON Valid
+                    </span>
+</td>
+<td class="py-space-sm px-space-md text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1 rounded hover:bg-surface-container text-primary" title="Peta Poligon">
+<span class="material-symbols-outlined text-[18px]">map</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container text-primary" title="Kelurahan">
+<span class="material-symbols-outlined text-[18px]">list_alt</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container text-primary" title="Edit">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3: Tanjung Karang Pusat -->
+<tr class="hover:bg-surface-container-low transition-colors bg-surface-container-lowest">
+<td class="py-space-sm px-space-md">
+<div class="flex items-center gap-space-xs">
+<div class="w-2 h-2 rounded-full bg-secondary"></div>
+<div>
+<div class="font-label-lg text-label-lg font-bold text-primary">Kec. Tj. Karang Pusat</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Kemendagri: <code class="bg-surface-container px-1 py-0.5 rounded text-primary font-mono font-semibold">18.71.04</code></div>
+</div>
+</div>
+</td>
+<td class="py-space-sm px-space-md">
+<div class="font-label-md text-label-md font-semibold text-on-surface">7 Kelurahan</div>
+<div class="text-on-surface-variant text-[11px]">Luas: 8.4 km² (95 RT)</div>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-semibold inline-block">
+                      Zona Pusat
+                    </span>
+<div class="text-[11px] text-on-surface-variant mt-0.5">Posko Induk Kartini</div>
+</td>
+<td class="py-space-sm px-space-md">
+<div class="font-label-md text-label-md font-medium text-on-surface">Maryani, S.IP, M.M</div>
+<div class="text-[11px] text-on-surface-variant">0821-6671-0022</div>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-bold inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">warning</span> 79 Laporan
+                    </span>
+<div class="text-[11px] text-[#9A3412] mt-0.5 font-semibold">Kerawanan Tinggi</div>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="px-2 py-0.5 rounded-full bg-[#F0FDF4] text-[#15803D] font-label-sm text-label-sm font-semibold flex items-center gap-1 w-max">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> GeoJSON Valid
+                    </span>
+</td>
+<td class="py-space-sm px-space-md text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1 rounded hover:bg-surface-container text-primary" title="Peta Poligon">
+<span class="material-symbols-outlined text-[18px]">map</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container text-primary" title="Kelurahan">
+<span class="material-symbols-outlined text-[18px]">list_alt</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container text-primary" title="Edit">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4: Sukarame -->
+<tr class="hover:bg-surface-container-low transition-colors bg-surface-container-lowest">
+<td class="py-space-sm px-space-md">
+<div class="flex items-center gap-space-xs">
+<div class="w-2 h-2 rounded-full bg-primary-container"></div>
+<div>
+<div class="font-label-lg text-label-lg font-bold text-primary">Kec. Sukarame</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Kemendagri: <code class="bg-surface-container px-1 py-0.5 rounded text-primary font-mono font-semibold">18.71.05</code></div>
+</div>
+</div>
+</td>
+<td class="py-space-sm px-space-md">
+<div class="font-label-md text-label-md font-semibold text-on-surface">6 Kelurahan</div>
+<div class="text-on-surface-variant text-[11px]">Luas: 14.6 km² (68 RT)</div>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-semibold inline-block">
+                      Zona Timur
+                    </span>
+<div class="text-[11px] text-on-surface-variant mt-0.5">Posko Kampus UTI / Ryacudu</div>
+</td>
+<td class="py-space-sm px-space-md">
+<div class="font-label-md text-label-md font-medium text-on-surface">Drs. Ahmad Rifai</div>
+<div class="text-[11px] text-on-surface-variant">0811-7201-9988</div>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm font-bold inline-flex items-center gap-1">
+                      29 Laporan
+                    </span>
+<div class="text-[11px] text-on-surface-variant mt-0.5">Kerawanan Terkendali</div>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="px-2 py-0.5 rounded-full bg-[#F0FDF4] text-[#15803D] font-label-sm text-label-sm font-semibold flex items-center gap-1 w-max">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> GeoJSON Valid
+                    </span>
+</td>
+<td class="py-space-sm px-space-md text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1 rounded hover:bg-surface-container text-primary" title="Peta Poligon">
+<span class="material-symbols-outlined text-[18px]">map</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container text-primary" title="Kelurahan">
+<span class="material-symbols-outlined text-[18px]">list_alt</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container text-primary" title="Edit">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 5: Teluk Betung Selatan -->
+<tr class="hover:bg-surface-container-low transition-colors bg-surface-container-lowest">
+<td class="py-space-sm px-space-md">
+<div class="flex items-center gap-space-xs">
+<div class="w-2 h-2 rounded-full bg-secondary-fixed-dim"></div>
+<div>
+<div class="font-label-lg text-label-lg font-bold text-primary">Kec. Teluk Betung Selatan</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Kemendagri: <code class="bg-surface-container px-1 py-0.5 rounded text-primary font-mono font-semibold">18.71.07</code></div>
+</div>
+</div>
+</td>
+<td class="py-space-sm px-space-md">
+<div class="font-label-md text-label-md font-semibold text-on-surface">6 Kelurahan</div>
+<div class="text-on-surface-variant text-[11px]">Luas: 10.1 km² (76 RT)</div>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-semibold inline-block">
+                      Zona Selatan
+                    </span>
+<div class="text-[11px] text-on-surface-variant mt-0.5">Posko Maritim Teluk</div>
+</td>
+<td class="py-space-sm px-space-md">
+<div class="font-label-md text-label-md font-medium text-on-surface">Bambang Sutejo, S.STP</div>
+<div class="text-[11px] text-on-surface-variant">0812-7230-1010</div>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm font-bold inline-flex items-center gap-1">
+                      41 Laporan
+                    </span>
+<div class="text-[11px] text-on-surface-variant mt-0.5">Kerawanan Sedang (Rob)</div>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="px-2 py-0.5 rounded-full bg-[#F0FDF4] text-[#15803D] font-label-sm text-label-sm font-semibold flex items-center gap-1 w-max">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> GeoJSON Valid
+                    </span>
+</td>
+<td class="py-space-sm px-space-md text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1 rounded hover:bg-surface-container text-primary" title="Peta Poligon">
+<span class="material-symbols-outlined text-[18px]">map</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container text-primary" title="Kelurahan">
+<span class="material-symbols-outlined text-[18px]">list_alt</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container text-primary" title="Edit">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 6: Kemiling -->
+<tr class="hover:bg-surface-container-low transition-colors bg-surface-container-lowest">
+<td class="py-space-sm px-space-md">
+<div class="flex items-center gap-space-xs">
+<div class="w-2 h-2 rounded-full bg-primary-container"></div>
+<div>
+<div class="font-label-lg text-label-lg font-bold text-primary">Kec. Kemiling</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Kemendagri: <code class="bg-surface-container px-1 py-0.5 rounded text-primary font-mono font-semibold">18.71.11</code></div>
+</div>
+</div>
+</td>
+<td class="py-space-sm px-space-md">
+<div class="font-label-md text-label-md font-semibold text-on-surface">9 Kelurahan</div>
+<div class="text-on-surface-variant text-[11px]">Luas: 24.3 km² (92 RT)</div>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-semibold inline-block">
+                      Zona Utara
+                    </span>
+<div class="text-[11px] text-on-surface-variant mt-0.5">Posko Wisata Cikuda</div>
+</td>
+<td class="py-space-sm px-space-md">
+<div class="font-label-md text-label-md font-medium text-on-surface">Ir. Nurul Hidayati</div>
+<div class="text-[11px] text-on-surface-variant">0819-2244-6789</div>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm font-bold inline-flex items-center gap-1">
+                      22 Laporan
+                    </span>
+<div class="text-[11px] text-on-surface-variant mt-0.5">Kerawanan Rendah</div>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="px-2 py-0.5 rounded-full bg-[#FFF7ED] text-[#C2410C] font-label-sm text-label-sm font-semibold flex items-center gap-1 w-max">
+<span class="material-symbols-outlined text-[14px]">tune</span> Kalibrasi Perbatasan
+                    </span>
+</td>
+<td class="py-space-sm px-space-md text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1 rounded hover:bg-surface-container text-primary" title="Peta Poligon">
+<span class="material-symbols-outlined text-[18px]">map</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container text-primary" title="Kelurahan">
+<span class="material-symbols-outlined text-[18px]">list_alt</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container text-primary" title="Edit">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination -->
+<div class="p-space-md bg-surface-container-low flex flex-col sm:flex-row items-center justify-between gap-space-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant">
+              Menampilkan entri 1 sampai 6 dari 20 total kecamatan terdaftar
+            </span>
+<div class="flex items-center gap-1">
+<button class="px-3 py-1 rounded-md bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container font-label-sm text-label-sm disabled:opacity-50" disabled="">
+                Sebelumnya
+              </button>
+<button class="px-3 py-1 rounded-md bg-primary-container text-surface-container-lowest font-label-sm text-label-sm font-bold">1</button>
+<button class="px-3 py-1 rounded-md bg-surface-container-lowest text-on-surface hover:bg-surface-container font-label-sm text-label-sm">2</button>
+<button class="px-3 py-1 rounded-md bg-surface-container-lowest text-on-surface hover:bg-surface-container font-label-sm text-label-sm">3</button>
+<button class="px-3 py-1 rounded-md bg-surface-container-lowest text-on-surface hover:bg-surface-container font-label-sm text-label-sm">4</button>
+<button class="px-3 py-1 rounded-md bg-surface-container-lowest text-on-surface hover:bg-surface-container font-label-sm text-label-sm">
+                Berikutnya
+              </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Interactive Mini Map Preview & GIS Lab Sync (4 Cols on Desktop) -->
+<div class="lg:col-span-4 flex flex-col gap-space-md">
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[22px]">map</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">Pratinjau Layer Spasial</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Polygon Boundaries &amp; Posko Satgas</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-[#F0FDF4] text-[#15803D] font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-[#15803D] animate-ping"></span> Live GIS
+            </span>
+</div>
+<!-- OpenStreetMap Visual Render Area -->
+<div class="relative w-full h-80 rounded-lg overflow-hidden bg-surface-container-high shadow-inner">
+<!-- Simulated Map Texture with Google Static Map Placeholder -->
+<div class="w-full h-full bg-cover bg-center" data-location="Bandar Lampung, Lampung, Indonesia" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAOE42Q0ma3fME7hODEPzZv25SOdk2pH0GPiOdzRizNsgZYtENvtJnbwBlhSgtomB-BMaPRVkRgpT1WMqy7wU3YoEEx_k0s2sbaBktib57sYHhl8kf56ihRtj_WI_dMk3vDvo61db-K8_ZACELaydGn_Tdb1hJMY24XEhq5xMOmY0UKx_p8T9GLGb31xdLFyPgzuBPKhMlNE6_ZMK5GjQI3JrDU-LjnGSvnyp6hg5iA')"></div>
+<!-- Vector Boundary Overlays (Polygons & Pins) -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none" fill="none" viewBox="0 0 400 320">
+<!-- Polygon Kec. Kedaton -->
+<polygon class="fill-primary-container/20 stroke-primary-container" points="120,40 210,60 190,140 100,120" stroke-dasharray="4 2" stroke-width="2"></polygon>
+<!-- Polygon Kec. Rajabasa -->
+<polygon class="fill-secondary-container/20 stroke-secondary-container" points="40,20 120,40 100,120 20,80" stroke-width="2"></polygon>
+<!-- Polygon Kec. Tanjung Karang Pusat -->
+<polygon class="fill-error/15 stroke-error" points="190,140 280,130 260,210 170,200" stroke-width="2"></polygon>
+<!-- Polygon Kec. Sukarame -->
+<polygon class="fill-primary-container/20 stroke-primary" points="210,60 360,80 340,180 280,130" stroke-width="2"></polygon>
+<!-- Polygon Kec. Teluk Betung -->
+<polygon class="fill-secondary/20 stroke-secondary" points="170,200 260,210 240,300 130,280" stroke-width="2"></polygon>
+</svg>
+<!-- Floating Map Pins / Marker Callouts -->
+<div class="absolute top-16 left-32 -translate-x-1/2 -translate-y-1/2 flex items-center gap-1 px-2 py-1 rounded bg-surface-container-lowest/95 backdrop-blur shadow-md text-primary font-label-sm text-label-sm border-0">
+<span class="w-2 h-2 rounded-full bg-secondary-container"></span>
+<span class="font-bold">Kec. Kedaton</span>
+<span class="px-1 rounded bg-error text-on-error text-[10px]">68</span>
+</div>
+<div class="absolute top-44 left-56 -translate-x-1/2 -translate-y-1/2 flex items-center gap-1 px-2 py-1 rounded bg-surface-container-lowest/95 backdrop-blur shadow-md text-primary font-label-sm text-label-sm border-0">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span class="font-bold">TKP (Pusat)</span>
+<span class="px-1 rounded bg-error text-on-error text-[10px]">79</span>
+</div>
+<!-- Posko Satgas Pin -->
+<div class="absolute bottom-16 right-20 flex items-center gap-1 px-2 py-1 rounded-full bg-secondary text-surface-container-lowest font-label-sm text-label-sm shadow-md">
+<span class="material-symbols-outlined text-[14px]">shield</span>
+<span>Posko Ryacudu</span>
+</div>
+<!-- Floating Layer Controls -->
+<div class="absolute top-3 right-3 flex flex-col gap-1 bg-surface-container-lowest/90 backdrop-blur p-1 rounded-lg shadow-sm">
+<button class="p-1 rounded hover:bg-surface-container text-on-surface" title="Perbesar">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container text-on-surface" title="Perkecil">
+<span class="material-symbols-outlined text-[18px]">remove</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container text-primary" title="Lapisan Layer">
+<span class="material-symbols-outlined text-[18px]">layers</span>
+</button>
+</div>
+<!-- Map Scale Indicator -->
+<div class="absolute bottom-2 left-2 bg-surface-container-lowest/80 backdrop-blur px-2 py-0.5 rounded text-[10px] font-mono text-on-surface-variant font-semibold">
+              Skala: 1:25.000 (WGS84)
+            </div>
+</div>
+<!-- Map Legend -->
+<div class="p-space-xs bg-surface-container-low rounded-lg flex flex-col gap-1">
+<span class="font-label-sm text-[10px] text-on-surface-variant uppercase font-bold tracking-wider">LEGENDA PETA GEOSPASIAL</span>
+<div class="grid grid-cols-2 gap-1 text-[11px] text-on-surface">
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-1 bg-primary-container rounded"></span>
+<span>Batas Kecamatan</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary-container"></span>
+<span>Posko Satgas Terpadu</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded bg-error/30"></span>
+<span>Zona Rawan Laporan</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-[#15803D]"></span>
+<span>Unit Satgas Siaga</span>
+</div>
+</div>
+</div>
+<!-- Geospatial UTI Node Info -->
+<div class="p-space-sm bg-surface-container rounded-lg flex items-start gap-space-xs text-on-surface">
+<span class="material-symbols-outlined text-primary-container text-[20px] flex-shrink-0 mt-0.5">school</span>
+<div class="flex flex-col gap-0.5">
+<span class="font-label-md text-label-md font-bold text-primary">Simpul Geospasial UTI - Pemda</span>
+<p class="font-body-sm text-[11px] text-on-surface-variant leading-tight">
+                Sinkron dengan Geoportal Simpul Jaringan Nasional (BIG) &amp; Laboratorium Sistem Informasi Geografis (GIS) Universitas Teknokrat Indonesia.
+              </p>
+</div>
+</div>
+</div>
+<!-- Quick Action Card for Boundary Calibration -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold text-primary">Kalibrasi Shapefile &amp; Koordinat</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">architecture</span>
+</div>
+<p class="font-body-sm text-[12px] text-on-surface-variant">
+            Apakah ada pemekaran wilayah RT/RW atau penyesuaian patok batas antar-kecamatan?
+          </p>
+<div class="flex items-center gap-2 pt-1">
+<button class="flex-1 py-1.5 px-3 rounded-lg bg-surface-container-low text-primary hover:bg-surface-container transition-colors font-label-sm text-label-sm font-semibold flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-[16px]">upload_file</span> Unggah GeoJSON
+            </button>
+<button class="flex-1 py-1.5 px-3 rounded-lg bg-surface-container-low text-primary hover:bg-surface-container transition-colors font-label-sm text-label-sm font-semibold flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-[16px]">edit_location</span> Tarik Titik Polygon
+            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Matrix: Automated Routing & Spatial Dispatch Engine -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col gap-space-md">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">route</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-primary">Matriks Integrasi Batas Wilayah ke Sistem Disposisi Otomatis</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Arsitektur Penugasan Reaksi Cepat Berbasis Geotagging Poligon Presisi</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="px-space-xs py-1 rounded bg-[#F0FDF4] text-[#15803D] font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">bolt</span> Auto-Routing Active
+          </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">Latensi Routing: 42ms</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Step 1 -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-primary font-label-md text-label-md font-bold">
+<div class="flex items-center gap-2">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-xs">1</span>
+<span>Geotagging &amp; RTK Snapping</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-secondary">satellite_alt</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Aplikasi mobile SIGAP KOTA warga mengirim koordinat lintang/bujur berakurasi tinggi yang otomatis di-snap ke batas poligon terdaftar tanpa intervensi manual.
+          </p>
+</div>
+<!-- Step 2 -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-primary font-label-md text-label-md font-bold">
+<div class="flex items-center gap-2">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-xs">2</span>
+<span>Validasi Kode Kemendagri</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-secondary">verified_user</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Algoritma Point-in-Polygon (PIP) memetakan aduan ke kode wilayah Kemendagri resmi (mis. <code class="text-primary font-mono font-semibold">18.71.02</code> Kedaton) untuk audit Satu Data Indonesia.
+          </p>
+</div>
+<!-- Step 3 -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-primary font-label-md text-label-md font-bold">
+<div class="flex items-center gap-2">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-xs">3</span>
+<span>Delegasi ke Satgas Terdekat</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-secondary">near_me</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Tiket aduan langsung diteruskan ke dashboard Camat, Lurah, serta armada satgas lapangan posko zona terkait dengan target SLA tanggap darurat &lt; 120 menit.
+          </p>
+</div>
+</div>
+</div>
+</div>
+</div></main><footer class="w-full bg-tertiary text-on-tertiary pt-space-lg pb-space-md"><div class="w-full px-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAERbnjQgJC865dwOWx_Vw6MPdGF4atR8C2fFyl8kIrBSzwhddGAGdXNGhbmg2wyHzj7BQU0WRSRQrE3HUFP8oIvSzKw72VOI6IsM-8bBNM_-FW7pc-ul0tN2mlLgJYJhIq7bVV2xFIumeFQpEnmO1MAwMwmHhqO-RuiWnf8wfrmwdqsu7V5BQcd7iVe4isKxfotrNRtat47SpHgTzqx9Y6QwWu21JG0FvClKbktXpeZZNtBRvG7XZ5KA" alt="Logo Pemda" class="h-8 w-auto object-contain"><span class="font-label-lg text-label-lg font-bold text-surface-container-lowest">Pemda Kota</span></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary-fixed-dim text-[24px]">school</span><span class="font-label-lg text-label-lg font-bold text-surface-container-lowest">Universitas Teknokrat Indonesia</span></div></div><div class="flex items-center gap-space-lg text-on-tertiary-container font-label-md text-label-md"><a class="hover:text-surface-container-lowest transition-colors" href="#">Standar Layanan Pengaduan (SLA)</a><a class="hover:text-surface-container-lowest transition-colors" href="#">Portal Satu Data Pemda</a><a class="hover:text-surface-container-lowest transition-colors" href="#">Call Center (0721) 14022</a></div></div><div class="w-full px-space-lg mt-space-md pt-space-sm text-center md:text-left"><p class="font-body-sm text-body-sm text-on-tertiary-container">Copyright©2026 by Mahasiswa Pengembang dan Dr. Erliyan Redy Susanto, M.Kom. Hak Cipta Dilindungi Undang-Undang.</p></div></footer></div>
+
+</body></html>
