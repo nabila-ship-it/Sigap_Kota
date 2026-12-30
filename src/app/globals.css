@@ -52,6 +52,7 @@
     background-color: var(--color-surface);
     color: var(--color-on-surface);
     overscroll-behavior: none;
+    overflow-x: hidden;
   }
 
   ::-webkit-scrollbar {
