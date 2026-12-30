@@ -220,7 +220,41 @@ export default function CitizenNavbar({ unreadCount = 2 }: { unreadCount?: numbe
               </Link>
             );
           })}
-          {!session.authenticated && (
+          {session.authenticated && session.user ? (
+            <div className="mt-2 pt-3 border-t border-surface-container flex flex-col gap-2">
+              <div className="px-3 py-2 rounded-xl bg-surface-container-low flex items-center justify-between">
+                <div>
+                  <div className="text-xs font-bold text-on-surface">
+                    {session.user.name}
+                  </div>
+                  <div className="text-[10px] text-secondary font-semibold">
+                    {session.user.roleLabel}
+                  </div>
+                </div>
+              </div>
+              {session.userType === "admin" && (
+                <Link
+                  href="/admin"
+                  onClick={() => setMobileOpen(false)}
+                  className="flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl bg-primary text-on-primary text-sm font-bold"
+                >
+                  <ShieldCheck className="w-4 h-4 text-secondary-container" />
+                  <span>Command Center</span>
+                </Link>
+              )}
+              <button
+                type="button"
+                onClick={() => {
+                  setMobileOpen(false);
+                  handleLogout();
+                }}
+                className="flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl bg-error-container text-on-error-container text-sm font-bold cursor-pointer"
+              >
+                <LogOut className="w-4 h-4" />
+                <span>Keluar</span>
+              </button>
+            </div>
+          ) : (
             <Link
               href="/login"
               onClick={() => setMobileOpen(false)}
