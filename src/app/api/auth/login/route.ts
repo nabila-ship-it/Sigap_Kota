@@ -98,12 +98,13 @@ export async function POST(request: NextRequest) {
       maxAge: 60 * 60 * 24,
     });
     return response;
-  } catch (err) {
+  } catch (err: unknown) {
     console.error("Login error:", err);
+    const detail = err instanceof Error ? err.message : String(err);
     return NextResponse.json(
       {
         success: false,
-        message: "Gagal terhubung ke database MySQL. Pastikan MySQL (XAMPP) aktif.",
+        message: `Gagal terhubung ke MySQL (${detail}).`,
       },
       { status: 500 }
     );
