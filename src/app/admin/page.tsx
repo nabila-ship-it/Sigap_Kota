@@ -152,7 +152,7 @@ export default function AdminDashboardPage() {
                             className="px-2.5 py-1.5 rounded-lg bg-secondary-container text-on-secondary-container text-xs font-bold flex items-center gap-1 cursor-pointer"
                           >
                             <Send className="w-3.5 h-3.5" />
-                            <span>Disposisi</span>
+                            <span>Proses</span>
                           </button>
                         )}
                         {t.status !== "Selesai" && (
