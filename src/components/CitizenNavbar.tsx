@@ -125,8 +125,8 @@ export default function CitizenNavbar({ unreadCount = 2 }: { unreadCount?: numbe
           })}
         </nav>
 
-        {/* Right Actions */}
-        <div className="flex items-center gap-2.5 shrink-0">
+        {/* Right Actions (Desktop) */}
+        <div className="hidden xl:flex items-center gap-2.5 shrink-0">
           <Link
             href="/notifikasi"
             className="relative p-2.5 rounded-xl bg-surface-container-low/70 hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors border border-transparent hover:border-primary/10"
@@ -142,7 +142,7 @@ export default function CitizenNavbar({ unreadCount = 2 }: { unreadCount?: numbe
 
           <Link
             href="/buat-laporan"
-            className="hidden sm:inline-flex items-center gap-1.5 bg-gradient-to-r from-secondary-container to-secondary-fixed-dim hover:brightness-105 text-on-secondary-container text-xs font-extrabold px-4 py-2.5 rounded-xl shadow-md shadow-secondary-container/25 transition-all hover:-translate-y-0.5 whitespace-nowrap"
+            className="inline-flex items-center gap-1.5 bg-gradient-to-r from-secondary-container to-secondary-fixed-dim hover:brightness-105 text-on-secondary-container text-xs font-extrabold px-4 py-2.5 rounded-xl shadow-md shadow-secondary-container/25 transition-all hover:-translate-y-0.5 whitespace-nowrap"
           >
             <PlusCircle className="w-4 h-4" />
             <span>Buat Laporan</span>
@@ -153,13 +153,13 @@ export default function CitizenNavbar({ unreadCount = 2 }: { unreadCount?: numbe
               {session.userType === "admin" && (
                 <Link
                   href="/admin"
-                  className="hidden md:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-primary text-on-primary text-xs font-bold shadow-sm hover:bg-primary-container transition-colors whitespace-nowrap"
+                  className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-primary text-on-primary text-xs font-bold shadow-sm hover:bg-primary-container transition-colors whitespace-nowrap"
                 >
                   <ShieldCheck className="w-3.5 h-3.5 text-secondary-container" />
                   <span>Command Center</span>
                 </Link>
               )}
-              <div className="hidden md:flex items-center gap-2 bg-surface-container-low/90 border border-primary/10 rounded-full pl-1.5 pr-3 py-1">
+              <div className="flex items-center gap-2 bg-surface-container-low/90 border border-primary/10 rounded-full pl-1.5 pr-3 py-1">
                 <div className="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center text-[11px] font-extrabold">
                   {initials}
                 </div>
@@ -190,16 +190,17 @@ export default function CitizenNavbar({ unreadCount = 2 }: { unreadCount?: numbe
               <span>Masuk</span>
             </Link>
           )}
-
-          <button
-            type="button"
-            onClick={() => setMobileOpen(!mobileOpen)}
-            className="xl:hidden p-2 rounded-xl text-on-surface hover:bg-surface-container"
-            aria-label="Toggle Menu"
-          >
-            {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
-          </button>
         </div>
+
+        {/* Mobile Hamburger Button Only */}
+        <button
+          type="button"
+          onClick={() => setMobileOpen(!mobileOpen)}
+          className="xl:hidden p-2.5 rounded-xl bg-surface-container-low text-primary hover:bg-surface-container"
+          aria-label="Toggle Menu"
+        >
+          {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+        </button>
       </div>
 
       {/* Mobile Drawer */}
