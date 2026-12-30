@@ -35,6 +35,7 @@ export async function getDb() {
       user: DB_USER,
       password: DB_PASSWORD,
       database: DB_NAME,
+      allowPublicKeyRetrieval: true,
     });
 
     await conn.query(`
@@ -121,6 +122,7 @@ export async function getDb() {
     user: DB_USER,
     password: DB_PASSWORD,
     database: DB_NAME,
+    allowPublicKeyRetrieval: true,
     waitForConnections: true,
     connectionLimit: 10,
   });
