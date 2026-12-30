@@ -34,12 +34,9 @@ export async function getDb() {
       port: DB_PORT,
       user: DB_USER,
       password: DB_PASSWORD,
+      database: DB_NAME,
     });
 
-    await conn.query(
-      `CREATE DATABASE IF NOT EXISTS \`${DB_NAME}\` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci`
-    );
-    await conn.query(`USE \`${DB_NAME}\``);
     await conn.query(`
       CREATE TABLE IF NOT EXISTS users (
         id INT AUTO_INCREMENT PRIMARY KEY,
